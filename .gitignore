@@ -153,3 +153,5 @@ client/.env.*
 server/.env
 server/.env.*
 !server/.env.example
+
+QUICK_REFERENCE.md
