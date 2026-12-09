@@ -7,7 +7,19 @@ SchoolDekho is a full-stack school discovery and management platform built for t
 
 The repository is split into a React + Vite frontend in `client/` and an Express + MongoDB backend in `server/`.
 
-## Features
+## Project Description in Details
+
+SchoolDekho brings school discovery and school-profile management together in one web application. Parents can locate schools using nearby search, refine results with practical filters, explore locations on a map, compare options, and use profiles and parent reviews to make informed choices.
+
+School administrators have a separate, role-protected workspace to create and maintain their school profile, manage photos, respond to reviews, and track profile engagement. The React frontend communicates with an Express API backed by MongoDB, with authentication and authorization separating parent and administrator capabilities.
+
+## Problem Statement and Proposed Solution
+
+Finding and evaluating schools can require parents to consult scattered listings and school websites, making it difficult to compare location, fees, facilities, and community feedback in one place. Schools also need a straightforward way to keep their information current and engage with prospective families.
+
+SchoolDekho addresses these needs with a centralized discovery platform: parents can search, filter, map, compare, and review schools, while school administrators can manage their profiles and view engagement analytics. This provides a shared source of school information while giving each user role the tools relevant to them.
+
+## Key Features and Technologies
 
 ### Parent experience
 
@@ -36,8 +48,6 @@ The repository is split into a React + Vite frontend in `client/` and an Express
 - Lazy-loaded routes, skeleton states, and error boundaries
 - Deployment guides for Render and Vercel already included in the repo
 
-## Tech Stack
-
 ### Frontend
 
 - React 19
@@ -50,7 +60,7 @@ The repository is split into a React + Vite frontend in `client/` and an Express
 - Google Maps via `@react-google-maps/api`
 - Recharts
 
-### Backend
+### Backend technologies
 
 - Node.js
 - Express 5
@@ -270,4 +280,3 @@ Deployment documentation is already included in the repo:
 - Add automated tests for API routes and key frontend flows
 - Add a root workspace script for running client and server together
 - Add CI for linting and production build validation
-
